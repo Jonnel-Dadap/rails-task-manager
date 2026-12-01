@@ -1,0 +1,24 @@
+<div class="max-w-2xl mx-auto mt-10">
+  <h1 class="text-2xl font-bold text-gray-900">
+    My Profile
+  </h1>
+
+  <div class="mt-6 p-6 bg-white rounded-xl border border-gray-200">
+    <div class="mb-4">
+      <p class="text-sm text-gray-500">Username</p>
+      <p class="font-semibold text-gray-900">
+        <%= @user.username %>
+      </p>
+    </div>
+
+    <div>
+      <p class="text-sm text-gray-500">password</p>
+      <p class="font-semibold text-gray-900">
+        <%= @user.encrypted_password %>
+      </p>
+    </div>
+  </div>
+
+  <%= link_to "Edit Profile", edit_profile_path,
+      class: "inline-block mt-5 px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-700" %>
+</div>
